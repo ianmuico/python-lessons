@@ -15,3 +15,24 @@ __pycache__/
 
 # Tooling helper file (not part of the project)
 .ignore
+
+# Generated output from week 3 scripts (re-created on every run)
+week3/junk.txt
+week3/summary.txt
+week3/sunshine_output.csv
+week3/with_newlines.txt
+week3/without_newlines.txt
+week3/demo_file.txt
+
+# Local databases
+*.db
+*.sqlite
+
+# PyCharm per-machine settings
+.idea/claudeCodeTabState.xml
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/db-forest-config.xml
+.idea/misc.xml
+.idea/sqldialects.xml
+.idea/workspace.xml
